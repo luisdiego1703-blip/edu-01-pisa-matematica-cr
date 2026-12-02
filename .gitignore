@@ -1,38 +1,19 @@
-# R files
+# --- Sistema operativo ---
+.DS_Store
+._*
+Thumbs.db
+# --- R / RStudio ---
 .Rhistory
 .RData
-.Rproj.user
+.Rproj.user/
+*_cache/
+# --- Temporales de Office ---
+~$*
+*.tmp
 *.Rproj
-
-# R Markdown
+*_files/
+*.log
+# Informes compilados: se ignoran, salvo el informe final
 *.html
 *.pdf
-*_cache/
-*_files/
-
-# Data files (uncomment if data is too large or sensitive)
-# *.csv
-# *.xlsx
-# *.rds
-
-# System files
-.DS_Store
-Thumbs.db
-.directory
-
-# Temporary files
-*.tmp
-*.temp
-~$*
-
-# Logs
-*.log
-
-# Output files you don't want to track
-# outputs/*.txt
-# outputs/*.csv
-
-# Personal notes
-notes.txt
-TODO.md
-draft/
+!reports/reporte_final.pdf
